@@ -1,0 +1,11 @@
+Zadatak:
+MPI - 4 procesa
+Implementirati konzolnu aplikaciju koja će na osnovu unesenog rednog broja zadatka od strane korisnika raditi sljedeće (zadaci će se priznati samo ako su urađeni najoptimalnijim metodama):
+
+1. Ispisati Hello from {redni broj procesa}!
+2. Proces 0 šalje procesu 1 broj koji unesete iz konzole. Proces 1 ispisuje tu vrijednost
+3. Proces 0 šalje svim ostalim procesima broj koji unosite iz konzole. Ostali procesi ispisuju taj broj - "Broj koji je primio {procesId} je {broj}"
+4. Proces 0 šalje svim ostalim procesima broj koji unosite iz konzole. Ostali procesi računaju kvadrat tog broja. Proces 0 računa sumu svih tih kvadrata i ispisuje u konzolu.
+5. Svaki proces generiše niz od 5 članova. Članovi niza se računaju kao: iteracija + rank. Npr. 0 + 0, 0 + 1, ..., 0 + 4. Proces 0 skuplja nizove od ostalih procesa, sprema elemente u niz i računa prosjek.
+6. Proces 0 šalje cijeli broj, realan broj i niz od 10 znakova procesu 1. Proces 1 ispisuje te podatke. Dozvoljeno je korištenje samo jedne MPI_Send naredbe.
+
